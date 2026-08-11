@@ -1,0 +1,5 @@
+const menu=document.querySelector('#menu'),nav=document.querySelector('nav');menu.onclick=()=>nav.classList.toggle('open');
+document.querySelectorAll('.filters button[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button[data-f]').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');document.querySelectorAll('.activity').forEach(x=>x.style.display=b.dataset.f==='all'||x.classList.contains(b.dataset.f)?'block':'none')});
+document.querySelector('#photos').onclick=()=>{photos.classList.add('selected');videos.classList.remove('selected');photoGrid.classList.remove('hidden');videoGrid.classList.add('hidden')};
+document.querySelector('#videos').onclick=()=>{videos.classList.add('selected');photos.classList.remove('selected');videoGrid.classList.remove('hidden');photoGrid.classList.add('hidden')};
+document.querySelector('#year').textContent=new Date().getFullYear();
